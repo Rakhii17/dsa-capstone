@@ -1,0 +1,32 @@
+{'name': 'Aman', 'interests': ['Music', 'Gaming', 'Coding']}
+{'name': 'Riya', 'interests': ['Dance', 'Music', 'Photography']}
+{'name': 'Arjun Singh', 'interests': ['Cricket', 'Gaming', 'Coding']}
+
+SOCIAL NETWORK
+1 -> [2, 3]
+2 -> [1, 4, 5]
+3 -> [1, 5, 7]
+4 -> [2, 6]
+5 -> [3, 7, 2]
+6 -> [4, 8]
+7 -> [5, 3]
+8 -> [6]
+
+BFS SHORTEST PATH
+[1, 2, 4, 6]
+[3, 1, 2, 4, 6, 8]
+
+DFS DEPTH 2
+[1, 2, 4, 5, 3, 7]
+
+DFS DEPTH 3
+[1, 2, 4, 6, 5, 3, 7]
+
+FRIEND RECOMMENDATIONS
+User: 3 | Common Interests: 2
+User: 5 | Common Interests: 2
+User: 7 | Common Interests: 2
+User: 2 | Common Interests: 1
+User: 4 | Common Interests: 1
+User: 8 | Common Interests: 1
+User: 6 | Common Interests: 0
